@@ -6,15 +6,14 @@
   <a href="https://alshahriar.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
 
-```ts
-const alShahriar = {
-  role: "Senior Software Engineer",
-  experience: "5+ years",
-  focus: ["LLM & RAG systems", "Function/tool calling", "Laravel backends"],
-  domains: ["Government", "Insurance", "E-commerce", "HR tech", "Fintech"],
-  education: ["M.Sc CSE, Jahangirnagar University", "B.Sc CSE, North South University"],
-};
-```
+## About
+
+| | |
+| --- | --- |
+| **Role** | Senior Software Engineer, 5+ years |
+| **Focus** | LLM & RAG systems · Function/tool calling · Laravel backends |
+| **Domains** | Government · Insurance · E-commerce · HR tech · Fintech |
+| **Education** | M.Sc CSE, Jahangirnagar University · B.Sc CSE, North South University |
 
 ## Stack
 
